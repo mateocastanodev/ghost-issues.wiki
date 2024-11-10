@@ -34,3 +34,27 @@ Descripción: Proporciona a los administradores la capacidad de gestionar los co
 * Comment-01: Verificar que un administrador puede ver la lista de comentarios en una publicación.
 * Comment-02: Verificar que un administrador puede aprobar un comentario pendiente.
 * Comment-03: Verificar que un administrador puede eliminar un comentario.
+
+
+# Resumen de Pros y Contras de cada Herramienta
+## Cypress
+### Pros:
+
+* Facilidad de Uso: Cypress es conocido por su fácil configuración y sintaxis intuitiva, lo que lo hace accesible incluso para principiantes.
+* Rapidez: Ofrece tiempos de ejecución rápidos debido a que corre en el mismo ciclo de ejecución que la aplicación.
+* Capacidades de Depuración: Cypress proporciona excelentes herramientas de depuración y un visor de tiempo real para observar las pruebas.
+
+### Contras:
+
+* Limitaciones en Pruebas Multi-tab: Cypress tiene limitaciones para manejar múltiples pestañas o ventanas.
+* Compatibilidad con Navegadores: Aunque está mejorando, su compatibilidad con navegadores es menor en comparación con Selenium.
+
+## Kraken
+### Pros:
+
+* Pruebas Visuales: Kraken permite integrar pruebas visuales, lo cual es útil para detectar cambios de diseño no deseados.
+* Soporte Multinavegador: Ofrece buen soporte para ejecutar pruebas en diferentes navegadores.
+### Contras:
+
+* Curva de Aprendizaje: Puede tener una curva de aprendizaje más pronunciada debido a su enfoque y características únicas.
+* Dependencias: Puede requerir configuraciones adicionales y dependencias que aumentan la complejidad inicial del proyecto.
