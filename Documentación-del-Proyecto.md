@@ -22,7 +22,7 @@ Descripción: Proporciona a los administradores la capacidad de gestionar los co
 * Post-01: Verificar que un administrador puede crear una nueva publicación con título y contenido.
 * Post-02: Verificar que un administrador puede publicar y luego despublicar un post borrador (draft).
 ### Escenarios de Administración de Etiquetas
-* Tag-01: Verificar que un administrador puede crear una nueva etiqueta.
+* Tag-01: Verificar que un administrador puede crear una nueva etiqueta con solo el nombre.
 * Tag-02: Verificar que un administrador puede asignar etiquetas a una publicación.
 ### Escenarios de Administración de Usuarios
 * User-01: Verificar que un administrador puede invitar a un nuevo miembro al sitio.
