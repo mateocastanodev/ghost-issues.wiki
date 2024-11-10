@@ -20,7 +20,7 @@ Descripción: Proporciona a los administradores la capacidad de gestionar los co
 ## Escenarios Seleccionados para Pruebas
 ### Escenarios de Administración de Publicaciones
 * Post-01: Verificar que un administrador puede crear una nueva publicación con título y contenido.
-* Post-02: Verificar que un administrador puede publicar y luego despublicar una entrada existente.
+* Post-02: Verificar que un administrador puede publicar y luego despublicar un post borrador (draft).
 ### Escenarios de Administración de Etiquetas
 * Tag-01: Verificar que un administrador puede crear una nueva etiqueta.
 * Tag-02: Verificar que un administrador puede asignar etiquetas a una publicación.
