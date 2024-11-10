@@ -1,26 +1,21 @@
 # Descripción de las Funcionalidades
-### 1. Autenticación de Usuarios
-Descripción: Permite a los administradores iniciar sesión en la aplicación para acceder a sus funciones administrativas y gestionar el contenido.
 
-### 2. Administración de Publicaciones
+### 1. Administración de Publicaciones
 Descripción: Proporciona a los administradores la capacidad de crear, editar, publicar y despublicar contenidos en forma de publicaciones.
 
-### 3. Administración de Etiquetas
+### 2. Administración de Etiquetas
 Descripción: Permite a los administradores organizar y clasificar las publicaciones mediante etiquetas.
 
-### 4. Administración de Usuarios
+### 3. Administración de Usuarios
 Descripción: Facilita a los administradores la gestión de los miembros del sitio, incluyendo la invitación de nuevos usuarios y la asignación de roles.
 
-### 5. Configuración del Sitio
+### 4. Configuración del Sitio
 Descripción: Permite a los administradores del sitio modificar la configuración general, incluyendo el título del sitio y su apariencia.
 
-### 6. Administración de Comentarios
+### 5. Administración de Comentarios
 Descripción: Proporciona a los administradores la capacidad de gestionar los comentarios en las publicaciones, permitiendo aprobar, rechazar o eliminar comentarios.
 
 ## Escenarios Seleccionados para Pruebas
-### Escenarios de Autenticación de Usuarios
-* Auth-01: Verificar que un administrador registrado puede iniciar sesión con credenciales válidas.
-* Auth-02: Verificar que un administrador no puede iniciar sesión con credenciales inválidas.
 ### Escenarios de Administración de Publicaciones
 * Post-01: Verificar que un administrador puede crear una nueva publicación con título y contenido.
 * Post-02: Verificar que un administrador puede publicar y luego despublicar una entrada existente.
