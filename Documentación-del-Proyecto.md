@@ -48,6 +48,7 @@ Descripción: Proporciona a los administradores la capacidad de gestionar los co
 
 * Limitaciones en Pruebas Multi-tab: Cypress tiene limitaciones para manejar múltiples pestañas o ventanas.
 * Compatibilidad con Navegadores: Aunque está mejorando, su compatibilidad con navegadores es menor en comparación con Selenium.
+* Se deben usar alternativas para que pueda correr adecuadamente cucumber
 
 ## Kraken
 ### Pros:
