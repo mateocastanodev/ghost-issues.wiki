@@ -8,8 +8,8 @@ Descripción: Proporciona a los administradores la capacidad de crear, editar, p
 ### 2. Administración de Etiquetas
 Descripción: Permite a los administradores organizar y clasificar las publicaciones mediante etiquetas.
 
-### 3. Administración de Usuarios
-Descripción: Facilita a los administradores la gestión de los miembros del sitio, incluyendo la invitación de nuevos usuarios y la asignación de roles.
+### 3. Administración de Miembros
+Descripción: Facilita a los administradores la gestión de los miembros del sitio, incluyendo la invitación de nuevos miembros y la búsqueda de miembros.
 
 ### 4. Configuración del Sitio
 Descripción: Permite a los administradores del sitio modificar la configuración general, incluyendo el título del sitio y su apariencia.
@@ -25,8 +25,8 @@ Descripción: Proporciona a los administradores la capacidad de gestionar los co
 * Tag-01: Verificar que un administrador puede crear una nueva etiqueta con solo el nombre.
 * Tag-02: Verificar que un administrador puede asignar etiquetas a una publicación.
 ### Escenarios de Administración de Usuarios
-* User-01: Verificar que un administrador puede invitar a un nuevo miembro al sitio.
-* User-02: Verificar que un administrador puede cambiar el rol de un miembro existente.
+* Member-01: Verificar que un administrador puede registrar a un nuevo miembro al sitio.
+* Member-02: Verificar que un administrador puede buscar un miembro existente.
 ### Escenarios de Configuración del Sitio
 * Config-01: Verificar que un administrador puede actualizar el título del sitio en las configuraciones generales.
 * Config-02: Verificar que un administrador puede cambiar el tema del sitio desde la configuración.
