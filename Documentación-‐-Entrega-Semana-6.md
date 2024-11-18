@@ -115,6 +115,8 @@ Incidencias encontradas al aplicar VRT
 3. https://github.com/mateocdev/ghost-issues/issues/21
 4. https://github.com/mateocdev/ghost-issues/issues/22
 5. https://github.com/mateocdev/ghost-issues/issues/23
+6. https://github.com/mateocdev/ghost-issues/issues/24
+7. https://github.com/mateocdev/ghost-issues/issues/25
 
 
 # Enlace al video.
