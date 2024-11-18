@@ -107,4 +107,14 @@ Estrategia de pruebas actualizada para VRT: https://docs.google.com/document/d/1
 
 # Enlace al sistema de registro de incidencias.
 
+Pagina de registro de incidencias del proyecto: https://github.com/mateocdev/ghost-issues/issues
+
+Incidencias encontradas al aplicar VRT
+1. https://github.com/mateocdev/ghost-issues/issues/19
+2. https://github.com/mateocdev/ghost-issues/issues/20
+3. https://github.com/mateocdev/ghost-issues/issues/21
+4. https://github.com/mateocdev/ghost-issues/issues/22
+5. https://github.com/mateocdev/ghost-issues/issues/23
+
+
 # Enlace al video.
