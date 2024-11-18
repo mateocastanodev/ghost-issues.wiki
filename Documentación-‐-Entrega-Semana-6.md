@@ -52,8 +52,19 @@ Detalle de los escenarios que fueron incluidos en ambas versiones para las prueb
 # Resumen de Pros y Contras de cada Herramienta
 ## BackstopJS
 ### Pros:
+* Automatización de comparaciones visuales: Genera informes interactivos y destaca diferencias visuales con precisión.
+* Integración con pipelines CI/CD: Fácil de incluir en flujos de integración y despliegue continuo para validar cambios visuales automáticamente si se utiliza de manera standalone.
+* Configurabilidad: Permite escenarios dinámicos para pruebas visuales específicas.
+* Resiliencia a pequeñas diferencias: Ajustes de tolerancia (misMatchThreshold) para ignorar diferencias menores como el antialiasing. Nos pareció muy util esta característica, nos ayuda a identificar mas rápido que cambios visuales se pueden considerar un issue y cuales no.
+* Soporte para diseño responsive: Pruebas visuales en múltiples resoluciones con una sola configuración.
 
 ### Contras:
+* Complejidad en la integración: Basado en las pruebas que hicimos durante el trabajo de la semana, creemos que esta diseñado para trabajar de manera independiente; aunque es cierto que sus 3 comandos se pueden usar programaticamente desde cualquier aplicación en Node JS, la forma en la que funciona no se puede cambiar ni usar ciertas funcionalidades de manera especifica, requiere adaptaciones adicionales, como la inyección dinámica de configuración para que puede leer nuestros screenshots capturados en las pruebas e2e.
+* Falta de soporte para capturas individuales: No tiene una API directa para capturar imágenes paso a paso; se necesitan soluciones alternativas como en el caso de kraken se utiliza el driver de webdriverio que ya viene incluido. Se intento hacer con Backstop pero tomar una captura solo es posible dentro del contexto de una prueba así que no se puede aislar esa funcionalidad y usarla libremente.
+* Dependencia de configuraciones estáticas: Los escenarios dinámicos necesitan ser generados antes de ejecutar las comparaciones. Es por eso que se necesita un archivo configuración existente previamente.
+* Limitaciones en los escenarios: No funciona con rutas locales sin un servidor HTTP, lo que agrega pasos extra al flujo de configurar los escenarios cuando se tienen resultados (screenshots) que no fueron capturados por BackstopJS sino por otra herramienta (kraken con webdriverio).
+* Curva de aprendizaje: Configurar BackstopJS para usos personalizados requiere tiempo y conocimientos específicos.
+
 
 # Enlace a las estrategias de prueba.
 
