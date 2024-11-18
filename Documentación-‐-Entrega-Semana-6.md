@@ -68,6 +68,8 @@ Detalle de los escenarios que fueron incluidos en ambas versiones para las prueb
 
 # Enlace a las estrategias de prueba.
 
+Estrategia de pruebas actualizada para VRT: https://docs.google.com/document/d/1k-YUKTBYdys0aanXa7crDCJbANg5UEFD/edit?usp=sharing&ouid=113627360958299965139&rtpof=true&sd=true
+
 # Enlace al sistema de registro de incidencias.
 
 # Enlace al video.
