@@ -120,3 +120,5 @@ Incidencias encontradas al aplicar VRT
 
 
 # Enlace al video.
+
+Video explicativo: https://www.loom.com/share/51c076b4adc74ef285b63f85cad1a453
