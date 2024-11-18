@@ -52,7 +52,7 @@ Detalle de los escenarios que fueron incluidos en ambas versiones para las prueb
 # Resumen de Pros y Contras de cada Herramienta
 ## BackstopJS
 ### Pros:
-* Automatización de comparaciones visuales: Genera informes interactivos y destaca diferencias visuales con precisión.
+* Automatización de comparaciones visuales: Genera informes interactivos de manera simple y rápida cuando se ejecuta standalone y destaca diferencias visuales con precisión.
 * Integración con pipelines CI/CD: Fácil de incluir en flujos de integración y despliegue continuo para validar cambios visuales automáticamente si se utiliza de manera standalone.
 * Configurabilidad: Permite escenarios dinámicos para pruebas visuales específicas.
 * Resiliencia a pequeñas diferencias: Ajustes de tolerancia (misMatchThreshold) para ignorar diferencias menores como el antialiasing. Nos pareció muy util esta característica, nos ayuda a identificar mas rápido que cambios visuales se pueden considerar un issue y cuales no.
