@@ -1,4 +1,8 @@
-# Documentación - Entrega Semana 
+# Documentación - Entrega Semana
+
+# Release Entrega Semana 6: https://github.com/mateocdev/ghost-issues/tree/v2.0.1
+
+ 
 ## Nombres y correos uniandes de los estudiantes que participaron en la entrega.
 
 Integrante 1:
