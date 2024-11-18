@@ -65,7 +65,42 @@ Detalle de los escenarios que fueron incluidos en ambas versiones para las prueb
 * Limitaciones en los escenarios: No funciona con rutas locales sin un servidor HTTP, lo que agrega pasos extra al flujo de configurar los escenarios cuando se tienen resultados (screenshots) que no fueron capturados por BackstopJS sino por otra herramienta (kraken con webdriverio).
 * Curva de aprendizaje: Configurar BackstopJS para usos personalizados requiere tiempo y conocimientos específicos.
 
+## PixelMatch
 
+### Pros
+Detección Precisa de Diferencias:
+
+Pixelmatch es una biblioteca que ofrece una detección precisa de diferencias píxel a píxel entre imágenes. Permite establecer un umbral de sensibilidad, lo que ayuda a reducir falsos positivos causados por diferencias menores, como el antialiasing.
+Automatización con Cypress:
+
+Cypress es una herramienta poderosa para pruebas end-to-end que ofrece una API fácil de usar, lo que permite integrar pruebas visuales de manera fluida en el flujo de trabajo de pruebas automatizadas.
+Feedback Rápido:
+
+Las pruebas visuales con Cypress y Pixelmatch pueden proporcionar un feedback rápido sobre cambios en la interfaz de usuario, permitiendo a los desarrolladores detectar y corregir errores visuales antes de que lleguen a producción.
+Configuración Flexible:
+
+Puedes personalizar la comparación de imágenes con Pixelmatch ajustando parámetros como el umbral de sensibilidad y el canal de color.
+Integración en CI/CD:
+
+Es fácil integrar las pruebas de regresión visual en un proceso de integración continua/despliegue continuo (CI/CD), asegurando que las regresiones visuales se detecten automáticamente en cada ciclo de desarrollo.
+### Contras
+Configuración Inicial:
+
+La integración de Pixelmatch con Cypress requiere una configuración inicial adicional, incluida la captura y almacenamiento de capturas de pantalla de referencia y la configuración de scripts para comparar imágenes.
+Mantenimiento de Capturas de Pantalla:
+
+Las capturas de pantalla de referencia deben mantenerse y actualizarse cada vez que haya cambios intencionados en la interfaz de usuario, lo que puede ser tedioso en proyectos con cambios frecuentes.
+Sensibilidad a Cambios Menores:
+
+Aunque el umbral de sensibilidad ayuda a reducir falsos positivos, aún pueden surgir problemas con cambios menores en las fuentes, tamaños de pantalla, o renderizado del navegador que podrían no ser relevantes pero desencadenan fallos en las pruebas.
+Limitaciones de Comparación Visual:
+
+Las pruebas de regresión visual no pueden identificar problemas funcionales o de lógica en la aplicación. Necesitan ser complementadas con pruebas funcionales para una cobertura completa.
+Dependencia de la Plataforma:
+
+Las diferencias en el renderizado entre distintos navegadores o sistemas operativos pueden afectar los resultados de las pruebas visuales, lo que requiere una estrategia de pruebas cuidadosa para manejar tales variaciones.
+Conclusión
+Usar Pixelmatch con Cypress para pruebas de regresión visual ofrece una manera efectiva de detectar cambios no deseados en la interfaz de usuario, pero requiere una gestión cuidadosa de las capturas de pantalla de referencia y una consideración de las diferencias menores en el renderizado. Es ideal en un entorno de desarrollo ágil donde el feedback rápido es crucial, pero debe ser parte de una estrategia de pruebas más amplia que incluya pruebas funcionales.
 # Enlace a las estrategias de prueba.
 
 Estrategia de pruebas actualizada para VRT: https://docs.google.com/document/d/1k-YUKTBYdys0aanXa7crDCJbANg5UEFD/edit?usp=sharing&ouid=113627360958299965139&rtpof=true&sd=true
