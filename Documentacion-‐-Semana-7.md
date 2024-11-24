@@ -5,7 +5,8 @@
 * Desactivar una suscripción para un miembro existente y validar.
 * Crear un newsletter y verificar su existencia.
 * Modificar el titulo y la descripcion del sitio
-* Cambiar el estado de un usuario y validar el cambio.
+* Modificar a un usuario y agregarle 500 caracteres en nota el maximo permitido.
+* Modificar a un usuario y agregarle mas de 500 caracteres que no son los permitidos.
 * Actualizar información de un tag y verificar la actualización.
 * Validar la creación de un newsletter con contenido fijo.
 * Eliminar una suscripción y confirmar la eliminación.
