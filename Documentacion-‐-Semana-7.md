@@ -2,8 +2,8 @@
 ### Pool de Datos A-priori
 * Crear un usuario y validar su creación.
 * Crear un tag y validar su creacion
-* Crear una suscripción para un miembro existente y validar.
-* Enviar un newsletter a un miembro y verificar el envío.
+* Desactivar una suscripción para un miembro existente y validar.
+* Crear un newsletter y verificar su existencia.
 * Asociar un label a un miembro y comprobar la asociación.
 * Cambiar el estado de un usuario y validar el cambio.
 * Actualizar información de un tag y verificar la actualización.
