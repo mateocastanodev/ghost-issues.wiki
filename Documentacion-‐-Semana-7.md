@@ -11,6 +11,9 @@
 *  Agregar staff como contribuidor a la plataforma
 * Modificar la información de un miembro y verificar el cambio.
 
+<img width="454" alt="Screenshot 2024-11-24 at 6 42 57 PM" src="https://github.com/user-attachments/assets/c6841d38-9c52-4aa1-9b77-a4f8957a3553">
+
+
 ### Pool de Datos (Pseudo) Aleatorio Dinámico
 * Generar un usuario aleatorio y verificar su creación.
 * Asignar un tag aleatorio a un post y validar la asociación.
