@@ -8,9 +8,9 @@
 * Modificar a un usuario y agregarle 500 caracteres en nota el maximo permitido.
 * Modificar a un usuario y agregarle mas de 500 caracteres que no son los permitidos.
 * Actualizar información de un tag y verificar la actualización.
-* Validar la creación de un newsletter con contenido fijo.
-* Eliminar una suscripción y confirmar la eliminación.
+*  Agregar staff como contribuidor a la plataforma
 * Modificar la información de un miembro y verificar el cambio.
+
 ### Pool de Datos (Pseudo) Aleatorio Dinámico
 * Generar un usuario aleatorio y verificar su creación.
 * Asignar un tag aleatorio a un post y validar la asociación.
@@ -22,6 +22,7 @@
 * Crear un newsletter aleatorio y validar su creación.
 * Eliminar una suscripción aleatoria y verificar.
 * Modificar aleatoriamente un miembro y comprobar el cambio.
+
 ### Escenario Aleatorio
 * Crear un usuario aleatorio y asignarle un rol al azar.
 * Generar un tag aleatorio y asignarlo a un post.
