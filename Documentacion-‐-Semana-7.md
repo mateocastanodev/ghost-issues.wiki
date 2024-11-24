@@ -1,33 +1,6 @@
-# Funcionalidades Cypress
-
-## Gestión de Usuarios:
-
-* Creación, modificación y cambio de estado de usuarios.
-* Asignación de roles a usuarios.
-
-## Gestión de Tags:
-
-* Creación, modificación y asociación de tags a posts.
-
-## Gestión de Suscripciones:
-
-* Creación, eliminación y validación de suscripciones para miembros y posts.
-
-## Gestión de Newsletters:
-
-* Creación, envío y verificación de newsletters hacia los miembros.
-## Gestión de Labels:
-
-* Creación y asociación de labels a miembros.
-## Gestión de Miembros:
-
-* Creación, modificación y etiquetado de miembros.
-
-# Escenarios identificados cypress
-
 ## Escenarios de Validación
 ### Pool de Datos A-priori
-* Crear un usuario con rol específico y validar su creación.
+* Crear un usuario y validar su creación.
 * Asignar un tag a un post existente y verificar la asociación.
 * Crear una suscripción para un miembro existente y validar.
 * Enviar un newsletter a un miembro y verificar el envío.
