@@ -4,7 +4,7 @@
 * Crear un tag y validar su creacion
 * Desactivar una suscripción para un miembro existente y validar.
 * Crear un newsletter y verificar su existencia.
-* Asociar un label a un miembro y comprobar la asociación.
+* Modificar el titulo y la descripcion del sitio
 * Cambiar el estado de un usuario y validar el cambio.
 * Actualizar información de un tag y verificar la actualización.
 * Validar la creación de un newsletter con contenido fijo.
