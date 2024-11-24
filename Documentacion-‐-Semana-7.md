@@ -1,7 +1,7 @@
 ## Escenarios de Validación
 ### Pool de Datos A-priori
 * Crear un usuario y validar su creación.
-* Asignar un tag a un post existente y verificar la asociación.
+* Crear un tag y validar su creacion
 * Crear una suscripción para un miembro existente y validar.
 * Enviar un newsletter a un miembro y verificar el envío.
 * Asociar un label a un miembro y comprobar la asociación.
