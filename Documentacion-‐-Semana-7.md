@@ -66,6 +66,7 @@ Lo hemos usado para validaciones de límites y pruebas negativas planificadas. E
 * Member-03: Crear un nuevo miembro con correo duplicado
 * Config-02: Actualizar el título del sitio con un titulo fuera del limite
 * Config-05: Actualizar el color del sitio con un color fuera del limite
+* Tag-02: Crear una nueva etiqueta con nombre y descripcion fuera del limite
 
 ### Pool de Datos (Pseudo) Aleatorio Dinámico
 * Post-03: Crear nuevo Post con titulo que contiene caracteres especiales
@@ -74,6 +75,7 @@ Lo hemos usado para validaciones de límites y pruebas negativas planificadas. E
 * Page-04: Buscar pagina con titulo que contiene caracteres especiales
 * Member-02: Crear un nuevo miembro con datos con correo invalido
 * Config-03: Actualizar el título del sitio con caracteres especiales
+* Tag-03: Crear una nueva etiqueta con nombre y descripcion caracteres especiales
 
 ### Escenario Aleatorio
 * Post-05: Crear nuevo Post con título o contenido en blanco
@@ -84,3 +86,5 @@ Lo hemos usado para validaciones de límites y pruebas negativas planificadas. E
 * Page-07: Editar Pagina a título y contenido en blanco y publicar
 * Config-01: Actualizar el título del sitio con un titulo valido
 * Config-04: Actualizar el color del sitio con un color valido
+* Tag-01: Crear una nueva etiqueta con nombre y descripcion valida
+* Tag-04: Asignar un tag aleatorio a un post y validar la asociación.
