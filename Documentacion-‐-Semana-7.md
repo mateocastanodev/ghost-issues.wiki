@@ -42,3 +42,36 @@
 * Crear un newsletter aleatorio y verificar el contenido.
 * Eliminar una suscripción aleatoria y validar.
 * Modificar un miembro aleatorio y verificar los cambios.
+
+
+# Kraken
+
+* Uso Pool de Datos A-Priori: Principalmente para pruebas donde los datos deben ser consistentes y para repetir el flujo satisfactoriamente.
+Lo hemos usado para validaciones de límites y pruebas negativas planificadas. Ejemplo: Verificar que un título de 256 caracteres no sea válido.
+* Uso de Pool de Datos Pseudo-Aleatorio Dinámico: Para explorar combinaciones no anticipadas de datos. Lo hemos usado para pruebas donde los datos deben adaptarse a cambios dinámicos del sistema y donde pueden haber muchas combinaciones que se deben generar al momento de la prueba utilizando un schema. Ejemplo: Probar con combinaciones aleatorias de títulos con caracteres especiales y contenido generado dinámicamente.
+* Uso Generación Aleatoria: Se generar valores requeridos para el escenario especifico sin necesidad de un esquema, por ejemplo establecer una valor vacio y otro aleatorio entre titulo y contenido.
+
+
+
+## Escenarios de Validación
+### Pool de Datos A-priori
+* Post-01: Crear una nueva publicación con título y contenido valido
+* Post-02: Crear nuevo Post con titulo que excede largo permitido
+* Post-08: Publicar post nuevo con título y contenido.
+* Page-01: Crear una nueva pagina con título y contenido valido
+* Page-02: Crear nueva Pagina con titulo que excede largo permitido
+* Page-08: Publicar pagina nueva con título y contenido.
+
+### Pool de Datos (Pseudo) Aleatorio Dinámico
+* Post-03: Crear nuevo Post con titulo que contiene caracteres especiales
+* Post-04: Buscar post con titulo que contiene caracteres especiales
+* Page-03: Crear nueva Pagina con titulo que contiene caracteres especiales
+* Page-04: Buscar pagina con titulo que contiene caracteres especiales
+
+### Escenario Aleatorio
+* Post-05: Crear nuevo Post con título o contenido en blanco
+* Post-06: Publicar Post con título o contenido en blanco
+* Post-07: Editar Post a título y contenido en blanco y publicar
+* Page-05: Crear nueva Pagina con título o contenido en blanco
+* Page-06: Publicar Pagina con título o contenido en blanco
+* Page-07: Editar Pagina a título y contenido en blanco y publicar
