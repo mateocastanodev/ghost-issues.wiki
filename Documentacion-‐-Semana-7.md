@@ -32,7 +32,7 @@
 
 ### Pool de Datos (Pseudo) Aleatorio Dinámico
 
-* Crear un usuario aleatorio y asignarle un rol al azar.
+* Actualiza el color de un tag con un dato pseudo aleatorio
 * Generar un tag aleatorio y asignarlo a un post.
 * Crear una suscripción aleatoria para un post aleatorio.
 * Enviar un newsletter aleatorio a un miembro aleatorio.
