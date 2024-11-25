@@ -16,7 +16,7 @@
 <img width="454" alt="Screenshot 2024-11-24 at 6 42 57 PM" src="https://github.com/user-attachments/assets/c6841d38-9c52-4aa1-9b77-a4f8957a3553">
 
 
-### Pool de Datos (Pseudo) Aleatorio Dinámico
+### Escenario Aleatorio
 * Generar un usuario aleatorio y verificar su creación.
 * Asignar un tag aleatorio a un post y validar la asociación.
 * Modificar un miembro con un email invalido.
@@ -30,8 +30,8 @@
 
 <img width="1512" alt="Screenshot 2024-11-24 at 9 06 55 PM" src="https://github.com/user-attachments/assets/6d624d69-fdd9-48e8-aaa7-94ce366a6606">
 
+### Pool de Datos (Pseudo) Aleatorio Dinámico
 
-### Escenario Aleatorio
 * Crear un usuario aleatorio y asignarle un rol al azar.
 * Generar un tag aleatorio y asignarlo a un post.
 * Crear una suscripción aleatoria para un post aleatorio.
