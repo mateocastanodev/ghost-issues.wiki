@@ -28,6 +28,7 @@
 * Agregar a staff como contribuidor con datos aleatorios a la plataforma
 * Cambiar aleatoriamente la informacion de un miembro y verificar el cambio
 
+<img width="1512" alt="Screenshot 2024-11-24 at 9 06 55 PM" src="https://github.com/user-attachments/assets/6d624d69-fdd9-48e8-aaa7-94ce366a6606">
 
 
 ### Escenario Aleatorio
