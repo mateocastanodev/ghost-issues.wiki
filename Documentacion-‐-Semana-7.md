@@ -42,6 +42,7 @@
 * Crear un newsletter aleatorio y verificar el contenido.
 * Eliminar una suscripción aleatoria y validar.
 * Modificar un miembro aleatorio y verificar los cambios.
+<img width="1512" alt="Screenshot 2024-11-24 at 10 53 03 PM" src="https://github.com/user-attachments/assets/858008c1-f57f-45f0-a2b2-dc997343c3ad">
 
 
 # Kraken
