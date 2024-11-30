@@ -62,8 +62,6 @@ https://github.com/mateocdev/ghost-issues/issues
 
 * Dependencia en Configuración y Experiencia Previas: La estrategia asume que las configuraciones iniciales y la experiencia previa en Ghost están completamente alineadas con los requerimientos actuales. Si hay algún cambio en las funcionalidades críticas o en el stack tecnológico, podría surgir una brecha en la cobertura inicial.
 
-* Limitada Validación de Integraciones Externas: Aunque se mencionan las pruebas de integración con redes sociales y correos electrónicos, no se detalla cómo se abordarán estas áreas. Esto podría generar riesgos si dichas funcionalidades tienen alta prioridad para el sistema.
-
 * Monitoreo de Resultados de Pruebas de Reconocimiento: Las herramientas de reconocimiento (Monkey Testing y GUI Ripping) generan gran cantidad de datos y resultados. Sin un plan detallado para priorizar y analizar los defectos encontrados, existe el riesgo de perder tiempo en defectos menores o falsos positivos.
 
 * Dependencia en Pruebas Visuales Automatizadas: Las pruebas de regresión visual pueden ser útiles, pero su efectividad depende de la estabilidad de la interfaz gráfica. Cambios frecuentes en el diseño podrían generar ruido en los resultados, disminuyendo su utilidad.
