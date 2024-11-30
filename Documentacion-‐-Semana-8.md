@@ -43,7 +43,8 @@ https://github.com/mateocdev/ghost-issues/issues
 
 # Limitaciones, costos adicionales al presupuesto, ventajas, y desventajas del proceso de pruebas propuesto para las 8 semanas
 
-### Costos adicionales al presupuesto, 
+### Costos adicionales al presupuesto
+* Planteamos utilizar 2 maquinas AWS EC2 de tipo t3.medium con un costo total de aproximadamente 63 USD por 730 horas de uso cada uno
 
 ### Ventajas de la Estrategia
 * Cobertura Integral y Balanceada: Al combinar automatización, pruebas de reconocimiento y validaciones manuales, hemos logrado un balance efectivo para abordar defectos tanto en áreas críticas como en comportamientos no anticipados.
