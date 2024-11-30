@@ -11,7 +11,7 @@ https://docs.google.com/spreadsheets/d/1eEZttDkc6Qo-iltiaZvnlX3YY7H9sPcs/edit?us
 https://github.com/mateocdev/ghost-issues/blob/master/entrega-final-e2e/README.md
 
 # Video 
-
+https://www.loom.com/share/b23c74569b5047bf8ec0596c34ba0d15
 
 # Issues
 
