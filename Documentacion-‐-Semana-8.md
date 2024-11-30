@@ -1,0 +1,1 @@
+https://github.com/mateocdev/ghost-issues/blob/master/entrega-final-e2e/README.md
