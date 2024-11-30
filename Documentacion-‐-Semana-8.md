@@ -17,7 +17,7 @@ https://github.com/mateocdev/ghost-issues/blob/master/entrega-final-e2e/README.m
 
 https://github.com/mateocdev/ghost-issues/issues
 
-# Resumen de Pros y Contras de Herramientas utilizadas
+# Resumen de Pros y Contras de Herramientas utilizadas en Semana 1
 
 ## Kraken
 ### Pros:
